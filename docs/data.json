@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T03:02:33+00:00",
+  "generated_at": "2026-11-28T21:31:04+00:00",
   "sports": {
     "wsoc": {
       "status": "ok",
@@ -72,7 +72,7 @@
           "cpts": "7"
         }
       ],
-      "updated_at": "2026-11-28T03:02:33+00:00"
+      "updated_at": "2026-11-28T21:31:04+00:00"
     },
     "msoc": {
       "status": "ok",
@@ -129,7 +129,7 @@
           "cpts": "3"
         }
       ],
-      "updated_at": "2026-11-28T03:02:33+00:00"
+      "updated_at": "2026-11-28T21:31:04+00:00"
     },
     "pfl": {
       "status": "ok",
@@ -215,7 +215,7 @@
           "ovr": "1-11"
         }
       ],
-      "updated_at": "2026-11-28T03:02:33+00:00"
+      "updated_at": "2026-11-28T21:31:04+00:00"
     },
     "wvball": {
       "status": "ok",
@@ -280,7 +280,7 @@
           "ovr": "6-19"
         }
       ],
-      "updated_at": "2026-11-28T03:02:33+00:00"
+      "updated_at": "2026-11-28T21:31:04+00:00"
     },
     "whockey": {
       "status": "ok",
@@ -333,7 +333,7 @@
           "team": "St. Thomas",
           "acronym": "STTHMN",
           "conf": "2-10-0",
-          "ovr": "5-10-0",
+          "ovr": "6-10-0",
           "pts": "7"
         },
         {
@@ -353,7 +353,7 @@
           "pts": "3"
         }
       ],
-      "updated_at": "2026-11-28T03:02:33+00:00"
+      "updated_at": "2026-11-28T21:31:04+00:00"
     },
     "uscho_womens_poll": {
       "status": "ok",
@@ -498,7 +498,7 @@
           "trend_dir": "same"
         }
       ],
-      "updated_at": "2026-11-28T03:02:33+00:00"
+      "updated_at": "2026-11-28T21:31:04+00:00"
     },
     "mhockey": {
       "status": "ok",
@@ -511,7 +511,7 @@
           "team": "Minnesota Duluth",
           "acronym": "UMD",
           "conf": "6-2-0",
-          "ovr": "11-4-2",
+          "ovr": "12-4-2",
           "gp": "8",
           "pts": "17",
           "ow_ol_sw": "1-0-0"
@@ -521,7 +521,7 @@
           "team": "North Dakota",
           "acronym": "UND",
           "conf": "5-0-1",
-          "ovr": "9-3-1",
+          "ovr": "9-4-1",
           "gp": "6",
           "pts": "16",
           "ow_ol_sw": "0-0-0"
@@ -581,7 +581,7 @@
           "team": "Arizona State",
           "acronym": "ASU",
           "conf": "1-5-0",
-          "ovr": "5-7-0",
+          "ovr": "6-7-0",
           "gp": "6",
           "pts": "5",
           "ow_ol_sw": "0-2-0"
@@ -591,7 +591,7 @@
           "team": "Colorado College",
           "acronym": "CC",
           "conf": "1-5-0",
-          "ovr": "7-6-1",
+          "ovr": "7-7-1",
           "gp": "6",
           "pts": "4",
           "ow_ol_sw": "0-1-0"
@@ -607,7 +607,7 @@
           "ow_ol_sw": "0-0-0"
         }
       ],
-      "updated_at": "2026-11-28T03:02:33+00:00"
+      "updated_at": "2026-11-28T21:31:04+00:00"
     },
     "uscho_mens_poll": {
       "status": "ok",
@@ -797,7 +797,7 @@
           "trend_dir": "new"
         }
       ],
-      "updated_at": "2026-11-28T03:02:33+00:00"
+      "updated_at": "2026-11-28T21:31:04+00:00"
     },
     "wbball": {
       "status": "ok",
@@ -807,17 +807,17 @@
       "rows": [
         {
           "rank": 1,
-          "team": "South Dakota",
-          "acronym": "USD",
-          "conf": "0-0",
-          "ovr": "6-2"
-        },
-        {
-          "rank": 2,
           "team": "St. Thomas",
           "acronym": "UST",
           "conf": "0-0",
           "ovr": "5-2"
+        },
+        {
+          "rank": 2,
+          "team": "South Dakota",
+          "acronym": "USD",
+          "conf": "0-0",
+          "ovr": "6-3"
         },
         {
           "rank": 3,
@@ -831,7 +831,7 @@
           "team": "South Dakota State",
           "acronym": "SDSU",
           "conf": "0-0",
-          "ovr": "3-3"
+          "ovr": "4-3"
         },
         {
           "rank": 5,
@@ -842,27 +842,27 @@
         },
         {
           "rank": 6,
+          "team": "North Dakota State",
+          "acronym": "NDSU",
+          "conf": "0-0",
+          "ovr": "3-5"
+        },
+        {
+          "rank": 7,
           "team": "North Dakota",
           "acronym": "UND",
           "conf": "0-0",
           "ovr": "2-4"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "team": "Oral Roberts",
           "acronym": "ORU",
           "conf": "0-0",
           "ovr": "3-6"
-        },
-        {
-          "rank": 8,
-          "team": "North Dakota State",
-          "acronym": "NDSU",
-          "conf": "0-0",
-          "ovr": "2-5"
         }
       ],
-      "updated_at": "2026-11-28T03:02:33+00:00"
+      "updated_at": "2026-11-28T21:31:04+00:00"
     },
     "mbball": {
       "status": "ok",
@@ -882,7 +882,7 @@
           "team": "Oral Roberts",
           "acronym": "ORU",
           "conf": "0-0",
-          "ovr": "4-3"
+          "ovr": "5-3"
         },
         {
           "rank": 3,
@@ -903,31 +903,31 @@
           "team": "St. Thomas",
           "acronym": "UST",
           "conf": "0-0",
-          "ovr": "5-5"
+          "ovr": "5-6"
         },
         {
           "rank": 6,
+          "team": "Omaha",
+          "acronym": "OMA",
+          "conf": "0-0",
+          "ovr": "4-5"
+        },
+        {
+          "rank": 7,
           "team": "Kansas City",
           "acronym": "UMKC",
           "conf": "0-0",
           "ovr": "3-5"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "team": "North Dakota State",
           "acronym": "NDSU",
           "conf": "0-0",
-          "ovr": "3-5"
-        },
-        {
-          "rank": 8,
-          "team": "Omaha",
-          "acronym": "OMA",
-          "conf": "0-0",
-          "ovr": "3-5"
+          "ovr": "3-6"
         }
       ],
-      "updated_at": "2026-11-28T03:02:33+00:00"
+      "updated_at": "2026-11-28T21:31:04+00:00"
     },
     "softball": {
       "status": "error",
@@ -983,7 +983,7 @@
           "ovr": "0-0"
         }
       ],
-      "updated_at": "2026-11-28T03:02:33+00:00"
+      "updated_at": "2026-11-28T21:31:04+00:00"
     }
   }
 }
