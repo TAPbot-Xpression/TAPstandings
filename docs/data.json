@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:38:44+00:00",
+  "generated_at": "2026-11-29T01:49:43+00:00",
   "sports": {
     "wsoc": {
       "status": "ok",
@@ -72,7 +72,7 @@
           "cpts": "7"
         }
       ],
-      "updated_at": "2026-11-28T22:38:44+00:00"
+      "updated_at": "2026-11-29T01:49:43+00:00"
     },
     "msoc": {
       "status": "ok",
@@ -129,7 +129,7 @@
           "cpts": "3"
         }
       ],
-      "updated_at": "2026-11-28T22:38:44+00:00"
+      "updated_at": "2026-11-29T01:49:43+00:00"
     },
     "pfl": {
       "status": "ok",
@@ -215,7 +215,7 @@
           "ovr": "1-11"
         }
       ],
-      "updated_at": "2026-11-28T22:38:44+00:00"
+      "updated_at": "2026-11-29T01:49:43+00:00"
     },
     "wvball": {
       "status": "ok",
@@ -280,7 +280,7 @@
           "ovr": "6-19"
         }
       ],
-      "updated_at": "2026-11-28T22:38:44+00:00"
+      "updated_at": "2026-11-29T01:49:43+00:00"
     },
     "whockey": {
       "status": "ok",
@@ -301,7 +301,7 @@
           "team": "Minnesota",
           "acronym": "MINNES",
           "conf": "9-1-0",
-          "ovr": "13-2-0",
+          "ovr": "14-2-0",
           "pts": "26"
         },
         {
@@ -309,7 +309,7 @@
           "team": "Wisconsin",
           "acronym": "WISC",
           "conf": "8-2-0",
-          "ovr": "12-2-0",
+          "ovr": "13-2-0",
           "pts": "24"
         },
         {
@@ -349,11 +349,11 @@
           "team": "Bemidji State",
           "acronym": "BEMIDJI",
           "conf": "1-11-0",
-          "ovr": "3-12-0",
+          "ovr": "3-13-0",
           "pts": "3"
         }
       ],
-      "updated_at": "2026-11-28T22:38:44+00:00"
+      "updated_at": "2026-11-29T01:49:43+00:00"
     },
     "uscho_womens_poll": {
       "status": "ok",
@@ -498,7 +498,7 @@
           "trend_dir": "same"
         }
       ],
-      "updated_at": "2026-11-28T22:38:44+00:00"
+      "updated_at": "2026-11-29T01:49:43+00:00"
     },
     "mhockey": {
       "status": "ok",
@@ -551,7 +551,7 @@
           "team": "Denver",
           "acronym": "DU",
           "conf": "4-1-1",
-          "ovr": "10-3-2",
+          "ovr": "10-4-2",
           "gp": "6",
           "pts": "13",
           "ow_ol_sw": "1-1-0"
@@ -607,7 +607,7 @@
           "ow_ol_sw": "0-0-0"
         }
       ],
-      "updated_at": "2026-11-28T22:38:44+00:00"
+      "updated_at": "2026-11-29T01:49:43+00:00"
     },
     "uscho_mens_poll": {
       "status": "ok",
@@ -797,7 +797,7 @@
           "trend_dir": "new"
         }
       ],
-      "updated_at": "2026-11-28T22:38:44+00:00"
+      "updated_at": "2026-11-29T01:49:43+00:00"
     },
     "wbball": {
       "status": "ok",
@@ -824,7 +824,7 @@
           "team": "Omaha",
           "acronym": "OMA",
           "conf": "0-0",
-          "ovr": "4-3"
+          "ovr": "4-4"
         },
         {
           "rank": 4,
@@ -862,7 +862,7 @@
           "ovr": "3-6"
         }
       ],
-      "updated_at": "2026-11-28T22:38:44+00:00"
+      "updated_at": "2026-11-29T01:49:43+00:00"
     },
     "mbball": {
       "status": "ok",
@@ -872,15 +872,15 @@
       "rows": [
         {
           "rank": 1,
-          "team": "South Dakota State",
-          "acronym": "SDSU",
+          "team": "Oral Roberts",
+          "acronym": "ORU",
           "conf": "0-0",
-          "ovr": "5-2"
+          "ovr": "5-3"
         },
         {
           "rank": 2,
-          "team": "Oral Roberts",
-          "acronym": "ORU",
+          "team": "South Dakota State",
+          "acronym": "SDSU",
           "conf": "0-0",
           "ovr": "5-3"
         },
@@ -907,15 +907,15 @@
         },
         {
           "rank": 6,
-          "team": "Omaha",
-          "acronym": "OMA",
+          "team": "Kansas City",
+          "acronym": "UMKC",
           "conf": "0-0",
           "ovr": "4-5"
         },
         {
           "rank": 7,
-          "team": "Kansas City",
-          "acronym": "UMKC",
+          "team": "Omaha",
+          "acronym": "OMA",
           "conf": "0-0",
           "ovr": "4-5"
         },
@@ -924,10 +924,10 @@
           "team": "North Dakota State",
           "acronym": "NDSU",
           "conf": "0-0",
-          "ovr": "3-6"
+          "ovr": "3-7"
         }
       ],
-      "updated_at": "2026-11-28T22:38:44+00:00"
+      "updated_at": "2026-11-29T01:49:43+00:00"
     },
     "softball": {
       "status": "error",
@@ -983,7 +983,7 @@
           "ovr": "0-0"
         }
       ],
-      "updated_at": "2026-11-28T22:38:44+00:00"
+      "updated_at": "2026-11-29T01:49:43+00:00"
     }
   }
 }
