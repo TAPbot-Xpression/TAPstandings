@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:48:53+00:00",
+  "generated_at": "2026-12-04T23:35:42+00:00",
   "sports": {
     "wsoc": {
       "status": "ok",
@@ -72,7 +72,7 @@
           "cpts": "7"
         }
       ],
-      "updated_at": "2026-12-04T21:48:53+00:00"
+      "updated_at": "2026-12-04T23:35:42+00:00"
     },
     "msoc": {
       "status": "ok",
@@ -129,7 +129,7 @@
           "cpts": "3"
         }
       ],
-      "updated_at": "2026-12-04T21:48:53+00:00"
+      "updated_at": "2026-12-04T23:35:42+00:00"
     },
     "pfl": {
       "status": "ok",
@@ -215,7 +215,7 @@
           "ovr": "1-11"
         }
       ],
-      "updated_at": "2026-12-04T21:48:53+00:00"
+      "updated_at": "2026-12-04T23:35:42+00:00"
     },
     "wvball": {
       "status": "ok",
@@ -280,7 +280,7 @@
           "ovr": "6-19"
         }
       ],
-      "updated_at": "2026-12-04T21:48:53+00:00"
+      "updated_at": "2026-12-04T23:35:42+00:00"
     },
     "whockey": {
       "status": "ok",
@@ -353,10 +353,10 @@
           "pts": "3"
         }
       ],
-      "updated_at": "2026-12-04T21:48:53+00:00"
+      "updated_at": "2026-12-04T23:35:42+00:00"
     },
     "uscho_womens_poll": {
-      "status": "stale",
+      "status": "ok",
       "id": "uscho_womens_poll",
       "name": "USCHO Women's Division I Ice Hockey Poll",
       "source": "https://www.uscho.com/rankings/d-i-womens-poll",
@@ -498,8 +498,7 @@
           "trend_dir": "down"
         }
       ],
-      "updated_at": "2026-12-04T10:30:48+00:00",
-      "error": "Page.wait_for_selector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator(\"table tbody tr\") to be visible\n"
+      "updated_at": "2026-12-04T23:35:42+00:00"
     },
     "mhockey": {
       "status": "ok",
@@ -608,7 +607,7 @@
           "ow_ol_sw": "0-0-0"
         }
       ],
-      "updated_at": "2026-12-04T21:48:53+00:00"
+      "updated_at": "2026-12-04T23:35:42+00:00"
     },
     "uscho_mens_poll": {
       "status": "ok",
@@ -798,7 +797,7 @@
           "trend_dir": "down"
         }
       ],
-      "updated_at": "2026-12-04T21:48:53+00:00"
+      "updated_at": "2026-12-04T23:35:42+00:00"
     },
     "wbball": {
       "status": "ok",
@@ -863,7 +862,7 @@
           "ovr": "3-7"
         }
       ],
-      "updated_at": "2026-12-04T21:48:53+00:00"
+      "updated_at": "2026-12-04T23:35:42+00:00"
     },
     "mbball": {
       "status": "ok",
@@ -928,7 +927,7 @@
           "ovr": "3-9"
         }
       ],
-      "updated_at": "2026-12-04T21:48:53+00:00"
+      "updated_at": "2026-12-04T23:35:42+00:00"
     },
     "softball": {
       "status": "error",
@@ -984,7 +983,7 @@
           "ovr": "0-0"
         }
       ],
-      "updated_at": "2026-12-04T21:48:53+00:00"
+      "updated_at": "2026-12-04T23:35:42+00:00"
     }
   }
 }
