@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:35:42+00:00",
+  "generated_at": "2026-12-05T02:45:41+00:00",
   "sports": {
     "wsoc": {
       "status": "ok",
@@ -72,7 +72,7 @@
           "cpts": "7"
         }
       ],
-      "updated_at": "2026-12-04T23:35:42+00:00"
+      "updated_at": "2026-12-05T02:45:41+00:00"
     },
     "msoc": {
       "status": "ok",
@@ -129,7 +129,7 @@
           "cpts": "3"
         }
       ],
-      "updated_at": "2026-12-04T23:35:42+00:00"
+      "updated_at": "2026-12-05T02:45:41+00:00"
     },
     "pfl": {
       "status": "ok",
@@ -215,7 +215,7 @@
           "ovr": "1-11"
         }
       ],
-      "updated_at": "2026-12-04T23:35:42+00:00"
+      "updated_at": "2026-12-05T02:45:41+00:00"
     },
     "wvball": {
       "status": "ok",
@@ -280,7 +280,7 @@
           "ovr": "6-19"
         }
       ],
-      "updated_at": "2026-12-04T23:35:42+00:00"
+      "updated_at": "2026-12-05T02:45:41+00:00"
     },
     "whockey": {
       "status": "ok",
@@ -292,68 +292,68 @@
           "rank": 1,
           "team": "Ohio State",
           "acronym": "OHIOST",
-          "conf": "11-1-0",
-          "ovr": "15-1-0",
-          "pts": "33"
+          "conf": "12-1-0",
+          "ovr": "16-1-0",
+          "pts": "36"
         },
         {
           "rank": 2,
-          "team": "Minnesota",
-          "acronym": "MINNES",
-          "conf": "9-1-0",
-          "ovr": "14-2-0",
-          "pts": "26"
+          "team": "Wisconsin",
+          "acronym": "WISC",
+          "conf": "9-2-0",
+          "ovr": "15-2-0",
+          "pts": "27"
         },
         {
           "rank": 3,
-          "team": "Wisconsin",
-          "acronym": "WISC",
-          "conf": "8-2-0",
-          "ovr": "14-2-0",
-          "pts": "24"
+          "team": "Minnesota",
+          "acronym": "MINNES",
+          "conf": "9-2-0",
+          "ovr": "14-3-0",
+          "pts": "26"
         },
         {
           "rank": 4,
-          "team": "St. Cloud State",
-          "acronym": "STCLOU",
-          "conf": "6-6-0",
-          "ovr": "8-10-0",
-          "pts": "17"
+          "team": "Minnesota Duluth",
+          "acronym": "MNDULU",
+          "conf": "6-5-0",
+          "ovr": "9-6-0",
+          "pts": "19"
         },
         {
           "rank": 5,
-          "team": "Minnesota Duluth",
-          "acronym": "MNDULU",
-          "conf": "5-5-0",
-          "ovr": "8-6-0",
-          "pts": "16"
+          "team": "St. Cloud State",
+          "acronym": "STCLOU",
+          "conf": "6-7-0",
+          "ovr": "8-11-0",
+          "pts": "17"
         },
         {
           "rank": 6,
           "team": "St. Thomas",
           "acronym": "STTHMN",
-          "conf": "2-10-0",
-          "ovr": "6-10-0",
-          "pts": "7"
+          "conf": "2-11-0",
+          "ovr": "6-11-0",
+          "pts": "8"
         },
         {
           "rank": 7,
           "team": "Minnesota State",
           "acronym": "MNSTMK",
-          "conf": "2-8-0",
-          "ovr": "6-8-1",
+          "conf": "2-9-0",
+          "ovr": "6-9-1",
           "pts": "6"
         },
         {
           "rank": 8,
           "team": "Bemidji State",
           "acronym": "BEMIDJI",
-          "conf": "1-11-0",
-          "ovr": "3-13-0",
-          "pts": "3"
+          "conf": "2-11-0",
+          "ovr": "4-13-0",
+          "pts": "5"
         }
       ],
-      "updated_at": "2026-12-04T23:35:42+00:00"
+      "updated_at": "2026-12-05T02:45:41+00:00"
     },
     "uscho_womens_poll": {
       "status": "ok",
@@ -498,7 +498,7 @@
           "trend_dir": "down"
         }
       ],
-      "updated_at": "2026-12-04T23:35:42+00:00"
+      "updated_at": "2026-12-05T02:45:41+00:00"
     },
     "mhockey": {
       "status": "ok",
@@ -530,11 +530,11 @@
           "rank": 3,
           "team": "Miami",
           "acronym": "MIA",
-          "conf": "5-3-0",
-          "ovr": "12-4-0",
-          "gp": "8",
-          "pts": "15",
-          "ow_ol_sw": "0-0-0"
+          "conf": "5-4-0",
+          "ovr": "12-5-0",
+          "gp": "9",
+          "pts": "16",
+          "ow_ol_sw": "0-1-0"
         },
         {
           "rank": 4,
@@ -558,20 +558,20 @@
         },
         {
           "rank": 6,
+          "team": "Western Michigan",
+          "acronym": "WMU",
+          "conf": "3-3-1",
+          "ovr": "9-4-1",
+          "gp": "7",
+          "pts": "9",
+          "ow_ol_sw": "2-0-1"
+        },
+        {
+          "rank": 7,
           "team": "St. Thomas",
           "acronym": "UST",
           "conf": "2-3-1",
           "ovr": "7-6-1",
-          "gp": "6",
-          "pts": "7",
-          "ow_ol_sw": "1-0-1"
-        },
-        {
-          "rank": 7,
-          "team": "Western Michigan",
-          "acronym": "WMU",
-          "conf": "2-3-1",
-          "ovr": "8-4-1",
           "gp": "6",
           "pts": "7",
           "ow_ol_sw": "1-0-1"
@@ -607,7 +607,7 @@
           "ow_ol_sw": "0-0-0"
         }
       ],
-      "updated_at": "2026-12-04T23:35:42+00:00"
+      "updated_at": "2026-12-05T02:45:41+00:00"
     },
     "uscho_mens_poll": {
       "status": "ok",
@@ -797,7 +797,7 @@
           "trend_dir": "down"
         }
       ],
-      "updated_at": "2026-12-04T23:35:42+00:00"
+      "updated_at": "2026-12-05T02:45:41+00:00"
     },
     "wbball": {
       "status": "ok",
@@ -810,7 +810,7 @@
           "team": "South Dakota",
           "acronym": "USD",
           "conf": "0-0",
-          "ovr": "7-3"
+          "ovr": "8-3"
         },
         {
           "rank": 2,
@@ -862,7 +862,7 @@
           "ovr": "3-7"
         }
       ],
-      "updated_at": "2026-12-04T23:35:42+00:00"
+      "updated_at": "2026-12-05T02:45:41+00:00"
     },
     "mbball": {
       "status": "ok",
@@ -927,7 +927,7 @@
           "ovr": "3-9"
         }
       ],
-      "updated_at": "2026-12-04T23:35:42+00:00"
+      "updated_at": "2026-12-05T02:45:41+00:00"
     },
     "softball": {
       "status": "error",
@@ -983,7 +983,7 @@
           "ovr": "0-0"
         }
       ],
-      "updated_at": "2026-12-04T23:35:42+00:00"
+      "updated_at": "2026-12-05T02:45:41+00:00"
     }
   }
 }
